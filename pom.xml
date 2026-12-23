@@ -13,6 +13,7 @@
         <module>lib-core</module>
         <module>bin-pub</module>
         <module>bin-sub</module>
+        <module>bin-driver</module>
     </modules>
     <dependencies>
         <dependency>
